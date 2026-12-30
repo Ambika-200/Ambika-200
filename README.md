@@ -33,3 +33,18 @@
 ---
 
 > "Start where you are. Use what you have. Do what you can." 🌱
+
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Ambika-200&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ambika-200\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ambika-200&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ambika-200\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Ambika-200&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ambika-200\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+## 🏆 GitHub Trophies
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Ambika-200&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Ambika-200\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
+\</p>
+
+
