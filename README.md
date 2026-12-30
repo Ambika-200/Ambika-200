@@ -1,28 +1,35 @@
-👋 Hi, I'm Ambika.M
+# 👋 Hi, I'm Ambika M!
 
-🎓 B.E. in Information Science & Engineering (RVITM, 3rd Year) | Diploma in Electronics & Communication 💻  
-💻 Learning C++ and Data Structures & Algorithms
-📚 Practicing coding problems daily
-📂 Sharing my learning journey on GitHub
-📧 ambikam812@gmail.com
+🎓 B.E. in Information Science & Engineering (RVITM, 3rd Year) | Diploma in Electronics & Communication
 
+💻 Exploring Software Development, Artificial Intelligence and Backend Technologies.
 
-• 🔧 Current Focus
-• Learning C++ and Data Structures & Algorithms
-• Practicing coding problems
-• Sharing programs on GitHub
+🌱 **Currently Learning**
+- Python, SQL and Data Structures & Algorithms.
+- C++ and Java (Basic).
+- FastAPI, RAG and AI application development.
+- Web Development using HTML and CSS.
 
-🛠️ Tools
-• C++
-• Visual Studio Code
-• Git (using) GitHub (learning) 
-• EDA Playground 
+🔧 **Current Focus**
+- Building practical software and AI projects.
+- Strengthening programming and problem-solving skills.
+- Exploring Retrieval-Augmented Generation (RAG).
+- Improving backend development skills.
+- Sharing my projects and learning journey on GitHub.
 
+🛠️ **Tools & Technologies**
+- Python | SQL | C++ | Java
+- HTML | CSS | React
+- FastAPI | ChromaDB
+- Visual Studio Code
+- Git & GitHub
+- EDA Playground
 
+🚀 **Featured Projects**
+- 🛡️ Drift Sentinel – AI-powered requirement intelligence platform.
+- 🍽️ AI Kitchen Assistant – Intelligent cooking assistant.
+- 🚗 Smart Car Parking System – IoT-based diploma project.
 
 ---
 
-> “Start where you are. Use what you have. Do what you can.” 🌱
-
-
-
+> "Start where you are. Use what you have. Do what you can." 🌱
