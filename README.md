@@ -37,15 +37,18 @@
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ambika-200&show_icons=true&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Ambika-200&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ambika-200\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ambika-200&layout=compact&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ambika-200&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ambika-200\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Ambika-200&theme=tokyonight&hide_border=true)
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Ambika-200&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ambika-200\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
 ## 🐍 Contribution Snake
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/Ambika-200/Ambika-200/output/github-contribution-grid-snake.svg)
-
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Ambika-200/Ambika-200/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Ambika-200/Ambika-200/output/github-contribution-grid-snake-dark.svg)" alt="Dark GitHub Contribution Snake" />
+\</p>
